@@ -1,0 +1,61 @@
+header {
+    width: 100%;
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+nav {
+    width: 96%;
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .circle {
+    width: 30px;
+    height: 30px;
+    background: #1e1e1e;
+    border-radius: 8px;
+}
+
+.logo h3 {
+    font-family: inter;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e1e1e;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+ul li a {
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-family: inter;
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748b;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+ul li a:hover {
+    color: #1e1e1e;
+    background: #f1f5f9;
+}
+
+ul li a.active {
+    color: #6366f1;
+    background: #eef2ff;
+    font-weight: 500;
+}
